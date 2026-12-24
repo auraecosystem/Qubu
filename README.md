@@ -110,3 +110,16 @@ Check Qubu's live legal pages before relying on these statements for compliance 
 ## Scope
 
 This repository is for English-language documentation, API discovery, and integration engineering around the publicly described Qubu platform. It does not copy Qubu's proprietary implementation, deploy code to qubu.ai, or modify any third-party system.
+
+## Crawler policy (repository reference)
+
+The repository's `robots.txt` defines crawler guidance for the public Qubu site:
+
+- General crawlers and the listed AI/search crawlers may crawl public pages.
+- The following paths are disallowed: `/inference/`, `/api/`, `/_next/`, `/admin/`, `/profile/*/settings`, `/gradio/`, and `/auth/`.
+- `Bytespider`, `Diffbot`, and `Omgilibot` are disallowed from the entire site.
+- The listed AI/search user agents include GPTBot, ClaudeBot, anthropic-ai, Google-Extended, Applebot-Extended, CCBot, OAI-SearchBot, ChatGPT-User, Claude-Web, Claude-User, Claude-SearchBot, PerplexityBot, and Perplexity-User.
+
+**Important:** This is a crawler preference, not an access-control mechanism. Protect private data and sensitive endpoints with server-side authentication and authorization. The policy disallows `/api/`, which also includes the documented OpenAPI path `/api/openapi.json`; crawlers that obey this policy will therefore be asked not to crawl that specification even though it remains listed above as a developer resource. Reconcile that policy on the actual Qubu deployment if the OpenAPI document is intended to be crawlable.
+
+The `robots.txt` file in this repository is a documentation/configuration artifact only. Committing it here does not publish it to `https://qubu.ai/robots.txt` or change Qubu's live crawler policy.
