@@ -1,0 +1,103 @@
+User-Agent: *
+Allow: /
+Disallow: /inference/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /profile/*/settings
+Disallow: /gradio/
+Disallow: /auth/
+
+User-Agent: GPTBot
+Allow: /
+Disallow: /inference/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /profile/*/settings
+Disallow: /gradio/
+Disallow: /auth/
+
+User-Agent: ClaudeBot
+User-Agent: anthropic-ai
+Allow: /
+Disallow: /inference/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /profile/*/settings
+Disallow: /gradio/
+Disallow: /auth/
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /inference/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /profile/*/settings
+Disallow: /gradio/
+Disallow: /auth/
+
+User-Agent: Applebot-Extended
+Allow: /
+Disallow: /inference/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /profile/*/settings
+Disallow: /gradio/
+Disallow: /auth/
+
+User-Agent: CCBot
+Allow: /
+Disallow: /inference/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /profile/*/settings
+Disallow: /gradio/
+Disallow: /auth/
+
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /inference/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /profile/*/settings
+Disallow: /gradio/
+Disallow: /auth/
+
+User-Agent: Claude-Web
+User-Agent: Claude-User
+User-Agent: Claude-SearchBot
+Allow: /
+Disallow: /inference/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /profile/*/settings
+Disallow: /gradio/
+Disallow: /auth/
+
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+Allow: /
+Disallow: /inference/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /profile/*/settings
+Disallow: /gradio/
+Disallow: /auth/
+
+User-Agent: Bytespider
+Disallow: /
+
+User-Agent: Diffbot
+Disallow: /
+
+User-Agent: Omgilibot
+Disallow: /
